@@ -1,1 +1,1 @@
-aa
+[https://github.com/mirokanzashi/workinjapan/wiki/%E5%9C%A8%E5%8F%B0%E7%81%A3%E7%9A%84%E5%89%8D%E7%BD%AE%E6%BA%96%E5%82%99](在台灣的前置準備)
